@@ -15,7 +15,7 @@ Estudio Sistemas Microinformáticos y Redes en Las Palmas de Gran Canaria. Aquí
 
 ## Cómo está hecha
 
-La portada cuenta cómo un portátil con 6 GB de RAM pasó a alojar diez servicios. Pulsa «Cómo empezó» para escuchar el relato. El terminal ilustrado cambia de escena al ritmo de la voz. «Ver la red» abre las tres rutas interactivas del homelab. La web respeta la preferencia de movimiento reducido.
+La portada cuenta cómo un portátil con 6 GB de RAM pasó a alojar diez servicios. Ahora funcionan en otro portátil de 8 GB. El relato conserva los 6 GB del primer equipo. Pulsa «Cómo empezó» para escuchar el relato. El terminal ilustrado cambia de escena al ritmo de la voz. «Ver la red» abre las tres rutas interactivas del homelab. La web respeta la preferencia de movimiento reducido.
 
 - `index.html` contiene la página en español y la ilustración del portátil.
 - `i18n.js` incluye los textos en inglés, francés e italiano.

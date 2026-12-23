@@ -22,10 +22,10 @@ window.I18N = {
   h1a: { es: 'Un portátil.', en: 'One laptop.', fr: 'Un portable.', it: 'Un portatile.' },
   h1b: { es: 'Diez servicios.', en: 'Ten services.', fr: 'Dix services.', it: 'Dieci servizi.' },
   lede: {
-    es: 'Soy Alessio González. Estudio Sistemas Microinformáticos y Redes en Las Palmas de Gran Canaria. En casa convertí un portátil de 6 GB de RAM en un servidor con Debian y Docker.',
-    en: 'I’m Alessio González, an IT systems and networking student in Las Palmas de Gran Canaria. At home I turned a laptop with 6 GB of RAM into a server running Debian and Docker.',
-    fr: 'Je suis Alessio González. J’étudie les systèmes et réseaux à Las Palmas de Gran Canaria. Chez moi, j’ai transformé un portable de 6 Go de RAM en serveur sous Debian et Docker.',
-    it: 'Sono Alessio González. Studio sistemi e reti a Las Palmas de Gran Canaria. A casa ho trasformato un portatile con 6 GB di RAM in un server con Debian e Docker.',
+    es: 'Soy Alessio González. Estudio Sistemas Microinformáticos y Redes en Las Palmas de Gran Canaria. En casa convertí un portátil de 6 GB de RAM en un servidor con Debian y Docker. Hoy funciona en otro de 8 GB.',
+    en: 'I’m Alessio González, an IT systems and networking student in Las Palmas de Gran Canaria. At home I turned a laptop with 6 GB of RAM into a server running Debian and Docker. It now runs on another one with 8 GB.',
+    fr: 'Je suis Alessio González. J’étudie les systèmes et réseaux à Las Palmas de Gran Canaria. Chez moi, j’ai transformé un portable de 6 Go de RAM en serveur sous Debian et Docker. Il tourne maintenant sur un autre, avec 8 Go.',
+    it: 'Sono Alessio González. Studio sistemi e reti a Las Palmas de Gran Canaria. A casa ho trasformato un portatile con 6 GB di RAM in un server con Debian e Docker. Oggi gira su un altro da 8 GB.',
   },
   labB: {
     es: 'Cómo llego a mis servicios desde casa y desde fuera.',
