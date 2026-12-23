@@ -1,6 +1,6 @@
 # Portfolio de Alessio González
 
-[Portfolio](https://alessiogonzalez.github.io/Portfolio/) · [CV en español](CV-Alessio-Gonzalez.pdf)
+[Portfolio](https://alessiogonzalez.github.io/Portfolio/) · [CV en español](CV-Alessio-Gonzalez.pdf) · [CV in English](CV-Alessio-Gonzalez-EN.pdf)
 
 Estudio Sistemas Microinformáticos y Redes en Las Palmas de Gran Canaria. Aquí reúno mi homelab y mis proyectos de sistemas, desarrollo y automatización.
 
@@ -22,6 +22,8 @@ La portada cuenta cómo un portátil con 6 GB de RAM pasó a alojar diez servici
 - `site.js` controla las interacciones, la cronología y los reproductores.
 - `pouchframes.js` aporta las curvas de animación. Su licencia MIT se incluye en `PouchFrames-LICENSE.txt`.
 - `site.css` contiene los estilos y los temas claro y oscuro.
+- `cv/` contiene las dos versiones del CV en HTML. Los PDF se generan con `node cv/pdf.cjs`, que usa Playwright.
+- `404.html` lleva a la portada cuando un enlace no existe.
 - `fonts/` incluye Geist Sans y Geist Mono con su licencia OFL.
 
 ## Pruebas y demostraciones

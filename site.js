@@ -57,6 +57,9 @@
       const v = lang === 'es' ? baseAria.get(el) : T[el.dataset.aria] && T[el.dataset.aria][lang];
       if (v) el.setAttribute('aria-label', v);
     });
+    $$('[data-cv]').forEach((el) => {
+      el.href = lang === 'es' ? 'CV-Alessio-Gonzalez.pdf' : 'CV-Alessio-Gonzalez-EN.pdf';
+    });
     $('#lang').value = lang;
     $('#lang').setAttribute('aria-label', t('langLabel'));
     syncTheme();
@@ -129,7 +132,7 @@
   });
 
   /* Sección activa en la navegación */
-  const links = $$('.nav a');
+  const links = $$('.nav a[href^="#"]');
   const sections = links.map((a) => $(a.hash));
   let sectionFrame = 0;
   let active = -1;

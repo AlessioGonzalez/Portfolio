@@ -1,6 +1,19 @@
 /* Textos en inglés, francés e italiano. El español está en index.html.
    Las claves coinciden con data-i (texto) y data-aria (aria-label). */
 window.I18N = {
+  fTitle: { en: 'Faults I’ve fixed', fr: 'Pannes que j’ai résolues', it: 'Guasti che ho risolto' },
+  fCause: { en: 'Cause', fr: 'Cause', it: 'Causa' },
+  fFix: { en: 'Fix', fr: 'Solution', it: 'Soluzione' },
+  fMore: { en: 'See all ten faults in the guide (Spanish)', fr: 'Voir les dix pannes du guide (en espagnol)', it: 'Vedi i dieci guasti della guida (in spagnolo)' },
+  f1a: { en: 'The TV loses Internet access after its DNS is set by hand.', fr: 'La télé n’a plus Internet après un réglage manuel du DNS.', it: 'La TV resta senza Internet dopo aver impostato il DNS a mano.' },
+  f1b: { en: 'Switching to a manual IP left it with the server’s address and no gateway.', fr: 'En passant en IP manuelle, elle avait gardé l’adresse du serveur, sans passerelle.', it: 'Passando all’IP manuale, aveva l’indirizzo del server e nessun gateway.' },
+  f1c: { en: 'I gave it a free IP, the router as gateway and the server as DNS.', fr: 'Je lui ai donné une IP libre, le routeur comme passerelle et le serveur comme DNS.', it: 'Le ho dato un IP libero, il router come gateway e il server come DNS.' },
+  f2a: { en: 'Over the VPN, SSH to the server hangs.', fr: 'Avec le VPN, la connexion SSH au serveur reste bloquée.', it: 'Con la VPN attiva, SSH verso il server resta bloccato.' },
+  f2b: { en: 'The firewall only allowed SSH from the home network. The VPN uses a different address range.', fr: 'Le pare-feu n’acceptait SSH que depuis le réseau local. Le VPN utilise une autre plage d’adresses.', it: 'Il firewall accettava SSH solo dalla rete di casa. La VPN usa un altro intervallo di indirizzi.' },
+  f2c: { en: 'I added a UFW rule that allows port 22 only on the WireGuard interface.', fr: 'J’ai ajouté une règle UFW qui autorise le port 22 uniquement sur l’interface WireGuard.', it: 'Ho aggiunto una regola UFW che consente la porta 22 solo sull’interfaccia WireGuard.' },
+  f3a: { en: 'A service is reachable from the network even though UFW blocks it.', fr: 'Un service reste accessible depuis le réseau alors qu’UFW le bloque.', it: 'Un servizio è raggiungibile dalla rete anche se UFW lo blocca.' },
+  f3b: { en: 'Docker publishes ports with its own rules, which bypass UFW.', fr: 'Docker publie les ports avec ses propres règles, qui contournent UFW.', it: 'Docker pubblica le porte con regole proprie, che aggirano UFW.' },
+  f3c: { en: 'I published the port on 127.0.0.1 only, so access always goes through the proxy.', fr: 'J’ai publié le port uniquement sur 127.0.0.1, pour toujours passer par le proxy.', it: 'Ho pubblicato la porta solo su 127.0.0.1, così si passa sempre dal proxy.' },
   platforms: {
     en: 'supported operating systems',
     fr: 'systèmes compatibles',
