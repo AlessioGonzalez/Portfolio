@@ -1,6 +1,6 @@
 # Portfolio de Alessio González
 
-[Portfolio](https://alessiogonzalez.github.io/Mi-portfolio/) · [CV en español](CV-Alessio-Gonzalez.pdf)
+[Portfolio](https://alessiogonzalez.github.io/Portfolio/) · [CV en español](CV-Alessio-Gonzalez.pdf)
 
 Estudio Sistemas Microinformáticos y Redes en Las Palmas de Gran Canaria. Aquí reúno mi homelab y mis proyectos de sistemas, desarrollo y automatización.
 
